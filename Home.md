@@ -1,3 +1,9 @@
-Welcome to the al2655 wiki!
+# Welcome to the al2655 wiki!
 
-8/8/2017 - Doing this in conjunction with running Meetups on job searching, career building. Recently changed web hosting strategy, moving more functions to other options for content and features. 
+**8/8/2017** - Doing this in conjunction with running Meetups on job searching, career building. Recently changed web hosting strategy, moving more functions to other options for content and features. 
+
+## To do list
+1. Updating menus for recording to email function
+2. Create call database
+3. Work on conferencing
+
