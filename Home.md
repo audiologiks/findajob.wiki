@@ -1,4 +1,4 @@
-# Welcome to the al2655 wiki!
+# Welcome to the webclient lab wiki!
 
 **10/25** - Clone the repo to localhost, and experiment with the different menus and client types.
 
