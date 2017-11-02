@@ -6,8 +6,8 @@ Roadmap
 * Adding a mentor system for reviewing recorded self-introductions
 
 **Q1 2018**
-Voice recognition and transciption
-Fax submission for voice content
+* Voice recognition and transciption
+* Fax submission for voice content
 
 Links to Repos
 ====
