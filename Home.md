@@ -1,10 +1,13 @@
 # Welcome to the webclient lab wiki!
+**11/8** Updated the files for libraries from twilio and google, and cleaned up some file urls.
 
-**10/25** - Clone the repo to localhost, and experiment with the different menus and client types.
+**10/25** Clone the repo to localhost, and experiment with the different menus and client types.
 
-**8/8/2017** - Doing this in conjunction with running Meetups on job searching, career building. Recently changed web hosting strategy, moving more functions to other options for content and features. 
+**8/8/2017** Doing this in conjunction with running Meetups on job searching, career building. Recently changed web hosting strategy, moving more functions to other options for content and features. 
 
-## To do list
+## To do list 
+
+See Issues list
 1. Updating menus for recording to email function
 2. Create call database
 3. Work on conferencing
