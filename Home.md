@@ -1,5 +1,5 @@
 # Welcome to the webclient lab wiki!
-This is for sample code used in a twilio-based project to create more interactive web pages using voice over the web. Much of the code will be based on sample code on the twilio website, and also code I use on audiologiks.com.
+This is for sample code used in a [twilio-based](https://www.twilio.com) project to create more interactive web pages using voice over the web. Much of the code will be based on sample code on the Twilio website, and also code I use on [audiologiks.com](https://www.audiologiks.com).
 
 **11/8** Updated the files for libraries from twilio and google, and cleaned up some file urls.
 
