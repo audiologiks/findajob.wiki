@@ -4,7 +4,7 @@ This is for sample code used in a [twilio-based](https://www.twilio.com) project
 # 2018
 1/9 Moving to Bootstrap from FreeCSSTemplates. will target to finish by 1/16. Reason is to make it mobile-friendly. 
 
-#2017
+# 2017
 **12/12** Finished 17 pages with voice capability, for the audiologiks.com domain. Will publish the template here.
 
 **11/8** Updated the files for libraries from twilio and google, and cleaned up some file urls.
