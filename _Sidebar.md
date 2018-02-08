@@ -2,7 +2,7 @@ Roadmap
 ===
 # 2018
 Q1 
-* Moving to bootstrap for css
+* <s>Moving to bootstrap for css</s>
 * Implementing codeigniter framework for testing and then move production website to it.
 * Translate website to Japanese, implement Japanese version
 
