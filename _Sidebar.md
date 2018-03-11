@@ -4,10 +4,10 @@ Roadmap
 Q1 
 * <s>Moving to bootstrap for css</s>
 * Implementing codeigniter framework for testing and then move production website to it.
-* Translate website to Japanese, implement Japanese version
+* <s>Translate website to Japanese, implement Japanese version</s>
 
-* Adding voice menus for job interviews by Geography (February)
-* Adding voice menus for projects to introduce job seekers (End of January)
+* Adding voice menus for job interviews by Geography (March)
+* Adding voice menus for projects to introduce job seekers (End of March)
 * Adding a mentor system for reviewing recorded self-introductions (March)
 
 Q2
