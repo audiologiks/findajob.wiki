@@ -4,6 +4,8 @@
 This is for sample code used in a [twilio-based](https://www.twilio.com) project to create more interactive web pages using voice over the web. Much of the code will be based on sample code on the Twilio website, and also code I use on [audiologiks.com](https://www.audiologiks.com).
 
 # 2018
+3/22 Created an attendance app for a Meetup. Will expand that to include engagement. I will add the code to the repo.
+
 1/30 Creating a template using bootstrap for the desktop app using twilio. Testing with Firefox, Chrome, Safari and Opera. Not usable on mobile yet.
 
 1/9 Moving to [Bootstrap](https://github.com/twbs/bootstrap) from what I am currently using, which is a template from then-called [FreeCSSTemplates](https://templated.co/), now Templated.com. I will target to finish by 1/16. Reason is to make it mobile-friendly. 
