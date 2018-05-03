@@ -1,6 +1,12 @@
 Roadmap
 ===
 # 2018
+Q2
+* Voice recognition and transcription
+* Fax submission for voice content
+* Creating content for Meetup users and notifications
+* Improve questions from users for recruiting feedback
+
 Q1 
 * <s>Moving to bootstrap for css</s>
 * Implementing codeigniter framework for testing and then move production website to it.
@@ -9,10 +15,6 @@ Q1
 * Adding voice menus for job interviews by Geography (March)
 * Adding voice menus for projects to introduce job seekers (End of March)
 * Adding a mentor system for reviewing recorded self-introductions (March)
-
-Q2
-* Voice recognition and transciption
-* Fax submission for voice content
 
 # 2017
 **Q4 2017**
