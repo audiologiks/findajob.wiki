@@ -1,9 +1,11 @@
-### We have started an indiegogo fundraising campaign 
-[https://igg.me/at/audiologiks/x/17973408](https://igg.me/at/audiologiks/x/17973408). Check it out to see more of what we do.
 # Welcome to the webclient lab wiki!
 This is for sample code used in a [twilio-based](https://www.twilio.com) project to create more interactive web pages using voice over the web. Much of the code will be based on sample code on the Twilio website, and also code I use on [audiologiks.com](https://www.audiologiks.com).
 
 # 2018
+7/7
+
+Doing webpages for a Meetup on working abroad
+
 3/22 Created an attendance app for a Meetup. Will expand that to include engagement. I will add the code to the repo.
 
 1/30 Creating a template using bootstrap for the desktop app using twilio. Testing with Firefox, Chrome, Safari and Opera. Not usable on mobile yet.
