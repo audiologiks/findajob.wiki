@@ -1,14 +1,17 @@
 Roadmap
 ===
-# 2018
+# 2019 
+
+Q1
+* Cerulean Bootswatch
+* Using Carousel example
+
+2018
+
 Q2
-* Voice recognition and transcription
 * Creating content for Meetup users and notifications
 * Improve questions from users for recruiting feedback
 * Adding voice menus for job interviews by Geography 
-* Adding voice menus for projects to introduce job seekers 
-* Adding a mentor system for reviewing recorded self-introductions 
-* Implementing codeigniter framework for testing and then move production website to it.
 
 Q1 
 * <s>Moving to bootstrap for css</s>
@@ -19,10 +22,6 @@ Q1
 * Adding voice menus for job interviews by Geography
 * Adding voice menus for projects to introduce job seekers 
 * Adding a mentor system for reviewing recorded self-introductions
-
-**Q1 2018**
-* Voice recognition and transciption
-* Fax submission for voice content
 
 Links to Repos
 ====
