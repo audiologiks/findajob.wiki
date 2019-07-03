@@ -1,6 +1,9 @@
 Roadmap
 ===
 # 2019 
+Q2
+* Using the mobile browser in Safari to record, works pretty well
+* Using forwarding to Trello and email
 
 Q1
 * Cerulean Bootswatch
