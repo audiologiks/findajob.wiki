@@ -28,8 +28,4 @@ Q1
 
 Links to Repos
 ====
-[kb-Articles](https://github.com/audiologiks/kb-Articles)
-
-[meetupmanager](https://github.com/audiologiks/meetupmanager)
-
 [webclient](https://github.com/audiologiks/webclient)
