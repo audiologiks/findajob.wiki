@@ -4,6 +4,8 @@ This is for sample code used in a [twilio-based](https://www.twilio.com) project
 Upcoming version is for 5.4.1 in August 2019.
 
 # 2019
+For Q4, (October - December), I have focused on putting more information about using the code to introduce Twilio for more DIY projects.
+
 For Q3, (July - September), I will make a audio menu for investor recordings for technology companies.
 
 For Q1, started a project to update site into Cerulean theme from [bootswatch](https://bootswatch.com/). Already based on using bootstrap, but adding more page variety from the examples.  Might also use [Slim](http://www.slimframework.com/) for the framework.
