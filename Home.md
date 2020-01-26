@@ -8,7 +8,7 @@ Upcoming version is for 6.1.1 in January 2020. Only change will be for the GUI.
 It will be trying out different styles for the web GUI and then putting more navigation styles into examples.
 I have also put new folders for a knowledge base (workingabroad/kb) of questions and answers on finding a job internationally, and for practicing karaoke using the voice code.
 
-As part of the migration, I have completed this much:
+As part of the migration, I have completed this much by 1/26/2020:
 
 | # of Articles | 1 - 20 | 21 - 40 | 41 - 60 | 61 - 80 | 81 - 90 |
 |---|---|---|---|---|---|
