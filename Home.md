@@ -4,6 +4,8 @@ This is for sample code used in a [twilio-based](https://www.twilio.com) project
 Upcoming version is for 6.1.1 in January 2020. Only change will be for the GUI.
 
 # For 2020
+v 6.1.2
+Adding the knowledge base for working abroad.
 
 It will be trying out different styles for the web GUI and then putting more navigation styles into examples.
 I have also put new folders for a knowledge base (workingabroad/kb) of questions and answers on finding a job internationally, and for practicing karaoke using the voice code.
