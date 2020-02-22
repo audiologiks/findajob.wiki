@@ -1,4 +1,4 @@
-# Welcome to the webclient lab wiki!
+# Welcome to the webclient wiki!
 This is for sample code used in a [twilio-based](https://www.twilio.com) project to create more interactive web pages using voice over the web. Much of the code will be based on sample code on the Twilio website, and also code I use on [audiologiks.com](https://www.audiologiks.com).
 
 Upcoming version is for 6.1.1 in January 2020. Only change will be for the GUI.
@@ -14,7 +14,7 @@ As part of the migration, I have completed this much by 1/26/2020:
 
 | # of Articles | 1 - 20 | 21 - 40 | 41 - 60 | 61 - 80 | 81 - 90 |
 |---|---|---|---|---|---|
-| 28% Done | 17/20 | 2/20 | 2/20 | 3/20 | 3/10 |
+| 28% Done | 18/20 | 20/20 | 11/20 | 3/20 | 3/10 |
 
 
 
