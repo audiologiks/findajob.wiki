@@ -14,7 +14,7 @@ As part of the migration, I have completed this much by 1/26/2020:
 
 | # of Articles | 1 - 20 | 21 - 40 | 41 - 60 | 61 - 82 | 
 |---|---|---|---|---|
-| 28% Done | 18/20 | 20/20 | 12/20 | 6/22 | 
+| 68% Done | 18/20 | 20/20 | 12/20 | 6/22 | 
 
 
 
