@@ -1,6 +1,8 @@
 # Welcome to the webclient wiki!
 This is for interactive content used for job seeking overseas and includes code to create more interactive web pages using voice over the web. Much of the text I use on [audiologiks.com](https://www.audiologiks.com).
 
+Using [ATOM as my text editor](https://flight-manual.atom.io/getting-started/sections/atom-basics/)
+
 Upcoming version is for 6.1.3 in March 2020. 
 
 # For 2020
