@@ -6,10 +6,10 @@ Minor changes pushed for 1.3.
 
 Putting video and different recording templates for use cases.
 
-** Self-study or teaching
-** Medical and Healthcare uses
-** Training / OJT
-** Interview preparation
+*Self-study or teaching
+*Medical and Healthcare uses
+*Training / OJT
+*Interview preparation
 
 Links to Repos
 ====
