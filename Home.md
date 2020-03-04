@@ -1,9 +1,14 @@
 # Welcome to the webclient wiki!
-This is for sample code used in a [twilio-based](https://www.twilio.com) project to create more interactive web pages using voice over the web. Much of the code will be based on sample code on the Twilio website, and also code I use on [audiologiks.com](https://www.audiologiks.com).
+This is for interactive content used for job seeking overseas and includes code to create more interactive web pages using voice over the web. Much of the text I use on [audiologiks.com](https://www.audiologiks.com).
 
-Upcoming version is for 6.1.1 in January 2020. Only change will be for the GUI.
+Upcoming version is for 6.1.3 in March 2020. 
 
 # For 2020
+v 6.1.3
+
+* Changed the GUI, moving to 6 buttons.
+* Moved links to knowledge articles to Github.
+
 v 6.1.2
 Adding the knowledge base for working abroad.
 
