@@ -1,21 +1,15 @@
 Roadmap
 # 2020
+Current version is v 6.
+
+Minor changes pushed for 1.3.
 
 Putting video and different recording templates for use cases.
 
 ** Self-study or teaching
-
 ** Medical and Healthcare uses
-
-** Training 
-
+** Training / OJT
 ** Interview preparation
-===
-# 2019 
-* Using the mobile browser in Safari to record, works pretty well
-* Using forwarding to Trello and email
-* Cerulean Bootswatch
-* Using Carousel example
 
 Links to Repos
 ====
