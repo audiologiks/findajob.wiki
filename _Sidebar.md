@@ -1,11 +1,7 @@
-Roadmap
-# 2020
-Current version is v 6.4
+# Roadmap
+## # 2025
+### Current version is v 11.1
 
-Minor changes pushed for 1.3.
-
-1. Self-study or teaching
-2. Training / OJT
-3. Interview preparation
+Minor changes pushed for 11.1.1
 
 Updating links and article summaries
